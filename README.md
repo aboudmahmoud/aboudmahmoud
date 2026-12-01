@@ -54,7 +54,7 @@ data class Developer(
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white"/>
   <img src="https://img.shields.io/badge/Kotlin%20Multiplatform-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
   <img src="https://img.shields.io/badge/Coroutines%20%26%20Flow-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hilt%20%2F%20Dagger-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hilt%20%26%20Dagger-3DDC84?style=flat-square&logo=android&logoColor=white"/>
   <img src="https://img.shields.io/badge/Koin-F88909?style=flat-square&logo=kotlin&logoColor=white"/>
   <img src="https://img.shields.io/badge/Room-3DDC84?style=flat-square&logo=android&logoColor=white"/>
   <img src="https://img.shields.io/badge/Retrofit%20%2F%20OkHttp-48B983?style=flat-square&logo=square&logoColor=white"/>
@@ -126,20 +126,7 @@ data class Developer(
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aboudmahmoud&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3DDC84&icon_color=3DDC84" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aboudmahmoud&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=3DDC84" alt="top languages"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=aboudmahmoud&theme=tokyonight&hide_border=true&background=0D1117&ring=3DDC84&fire=3DDC84&currStreakLabel=3DDC84" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aboudmahmoud&bg_color=0D1117&color=3DDC84&line=00897B&point=ffffff&area=true&hide_border=true" width="100%" alt="activity graph"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aboudmahmoud&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1" alt="trophies"/>
 </p>
 
 ---
